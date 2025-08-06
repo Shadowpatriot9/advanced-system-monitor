@@ -1,0 +1,13 @@
+{
+  "update_interval": 1,
+  "max_cpu_cores": 8,
+  "temperature_unit": "celsius",
+  "auto_start_monitoring": true,
+  "show_network_capture": true,
+  "log_level": "INFO",
+  "theme": "dark",
+  "chart_history_length": 100,
+  "auto_update_check": true,
+  "notification_sound": true,
+  "export_format": "json"
+}

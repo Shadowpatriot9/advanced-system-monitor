@@ -1,0 +1,17 @@
+# Advanced System Monitor - Python Dependencies
+
+# UI Framework
+customtkinter>=5.2.0
+
+# System monitoring and process management
+psutil>=5.9.0
+
+# Data visualization
+matplotlib>=3.6.0
+numpy>=1.21.0
+
+# Optional dependencies for development
+# Uncomment if needed for development/testing
+# pytest>=7.0.0
+# black>=22.0.0
+# flake8>=4.0.0
